@@ -1,0 +1,25 @@
+{
+  "id": "battery-1777906253424-hqflrq",
+  "name": "T-Drones - ARES Semi-Solid Li-Ion, 6S 16000mAh",
+  "notes": "",
+  "createdAt": "2026-05-04T14:50:53.424Z",
+  "updatedAt": "2026-05-19T10:55:21.135Z",
+  "data": {
+    "componentName": "T-Drones - ARES Semi-Solid Li-Ion, 6S 16000mAh",
+    "cellCount": 6,
+    "chemistry": "Li-ion",
+    "fullVoltageV": 25.2,
+    "voltageV": 21.6,
+    "cutoffVoltageV": 16.8,
+    "capacityAh": 16,
+    "dischargeC": 10,
+    "chargeCurrentA": 60,
+    "batteryWeightKg": 1.52,
+    "packageWeightKg": 1.67,
+    "dimensionsMm": [
+      191,
+      77,
+      52
+    ]
+  }
+}

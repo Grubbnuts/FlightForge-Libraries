@@ -1,0 +1,388 @@
+{
+  "id": "motor-1777921180683-sir9w4",
+  "role": "cruise",
+  "name": "T-Motor - AT 4120",
+  "notes": "",
+  "createdAt": "2026-05-04T18:59:40.683Z",
+  "updatedAt": "2026-05-04T22:33:59.803Z",
+  "data": {
+    "componentName": "T-Motor - AT 4120",
+    "voltageV": 44.148999999999994,
+    "kvRating": 0,
+    "kv": 0,
+    "propDiameterIn": 16,
+    "propPitchIn": 8,
+    "rpm": 8963,
+    "bladeCount": 2,
+    "currentA": 36.52,
+    "powerW": 1596.93,
+    "staticThrustG": 5504,
+    "motorMassG": 304,
+    "maxContCurrentA": 45,
+    "maxContPowerW": 2100,
+    "performanceCurve": [
+      {
+        "throttlePct": 40,
+        "thrustG": 1012,
+        "torqueNm": 0.203,
+        "currentA": 2.7,
+        "rpm": 3880,
+        "powerW": 119.63,
+        "efficiencyGW": 8.46,
+        "temperatureC": 0
+      },
+      {
+        "throttlePct": 45,
+        "thrustG": 1235,
+        "torqueNm": 0.248,
+        "currentA": 3.3,
+        "rpm": 4287,
+        "powerW": 146.11,
+        "efficiencyGW": 8.45,
+        "temperatureC": 0
+      },
+      {
+        "throttlePct": 50,
+        "thrustG": 1574,
+        "torqueNm": 0.319,
+        "currentA": 4.56,
+        "rpm": 4838,
+        "powerW": 201.83,
+        "efficiencyGW": 7.8,
+        "temperatureC": 0
+      },
+      {
+        "throttlePct": 55,
+        "thrustG": 2014,
+        "torqueNm": 0.411,
+        "currentA": 6.75,
+        "rpm": 5422,
+        "powerW": 298.59,
+        "efficiencyGW": 6.75,
+        "temperatureC": 0
+      },
+      {
+        "throttlePct": 60,
+        "thrustG": 2331,
+        "torqueNm": 0.478,
+        "currentA": 8.19,
+        "rpm": 5832,
+        "powerW": 362.23,
+        "efficiencyGW": 6.43,
+        "temperatureC": 0
+      },
+      {
+        "throttlePct": 65,
+        "thrustG": 2712,
+        "torqueNm": 0.558,
+        "currentA": 9.84,
+        "rpm": 6243,
+        "powerW": 434.86,
+        "efficiencyGW": 6.24,
+        "temperatureC": 0
+      },
+      {
+        "throttlePct": 70,
+        "thrustG": 3146,
+        "torqueNm": 0.653,
+        "currentA": 12.69,
+        "rpm": 6716,
+        "powerW": 560.11,
+        "efficiencyGW": 5.62,
+        "temperatureC": 0
+      },
+      {
+        "throttlePct": 75,
+        "thrustG": 3586,
+        "torqueNm": 0.749,
+        "currentA": 15.43,
+        "rpm": 7132,
+        "powerW": 680.25,
+        "efficiencyGW": 5.27,
+        "temperatureC": 0
+      },
+      {
+        "throttlePct": 80,
+        "thrustG": 4067,
+        "torqueNm": 0.857,
+        "currentA": 18.63,
+        "rpm": 7565,
+        "powerW": 820.64,
+        "efficiencyGW": 4.96,
+        "temperatureC": 0
+      },
+      {
+        "throttlePct": 90,
+        "thrustG": 4934,
+        "torqueNm": 1.071,
+        "currentA": 26.06,
+        "rpm": 8288,
+        "powerW": 1144.2,
+        "efficiencyGW": 4.31,
+        "temperatureC": 0
+      },
+      {
+        "throttlePct": 100,
+        "thrustG": 5504,
+        "torqueNm": 1.347,
+        "currentA": 36.52,
+        "rpm": 8963,
+        "powerW": 1596.93,
+        "efficiencyGW": 3.45,
+        "temperatureC": 0
+      }
+    ],
+    "testSets": [
+      {
+        "id": "setup-44.1v-15.0x8.0-2b",
+        "name": "15*8",
+        "voltageV": 44.148999999999994,
+        "propDiameterIn": 16,
+        "propPitchIn": 8,
+        "rpm": 8963,
+        "bladeCount": 2,
+        "currentA": 36.52,
+        "powerW": 1596.93,
+        "staticThrustG": 5504,
+        "performanceCurve": [
+          {
+            "throttlePct": 40,
+            "thrustG": 1012,
+            "torqueNm": 0.203,
+            "currentA": 2.7,
+            "rpm": 3880,
+            "powerW": 119.63,
+            "efficiencyGW": 8.46,
+            "temperatureC": 0
+          },
+          {
+            "throttlePct": 45,
+            "thrustG": 1235,
+            "torqueNm": 0.248,
+            "currentA": 3.3,
+            "rpm": 4287,
+            "powerW": 146.11,
+            "efficiencyGW": 8.45,
+            "temperatureC": 0
+          },
+          {
+            "throttlePct": 50,
+            "thrustG": 1574,
+            "torqueNm": 0.319,
+            "currentA": 4.56,
+            "rpm": 4838,
+            "powerW": 201.83,
+            "efficiencyGW": 7.8,
+            "temperatureC": 0
+          },
+          {
+            "throttlePct": 55,
+            "thrustG": 2014,
+            "torqueNm": 0.411,
+            "currentA": 6.75,
+            "rpm": 5422,
+            "powerW": 298.59,
+            "efficiencyGW": 6.75,
+            "temperatureC": 0
+          },
+          {
+            "throttlePct": 60,
+            "thrustG": 2331,
+            "torqueNm": 0.478,
+            "currentA": 8.19,
+            "rpm": 5832,
+            "powerW": 362.23,
+            "efficiencyGW": 6.43,
+            "temperatureC": 0
+          },
+          {
+            "throttlePct": 65,
+            "thrustG": 2712,
+            "torqueNm": 0.558,
+            "currentA": 9.84,
+            "rpm": 6243,
+            "powerW": 434.86,
+            "efficiencyGW": 6.24,
+            "temperatureC": 0
+          },
+          {
+            "throttlePct": 70,
+            "thrustG": 3146,
+            "torqueNm": 0.653,
+            "currentA": 12.69,
+            "rpm": 6716,
+            "powerW": 560.11,
+            "efficiencyGW": 5.62,
+            "temperatureC": 0
+          },
+          {
+            "throttlePct": 75,
+            "thrustG": 3586,
+            "torqueNm": 0.749,
+            "currentA": 15.43,
+            "rpm": 7132,
+            "powerW": 680.25,
+            "efficiencyGW": 5.27,
+            "temperatureC": 0
+          },
+          {
+            "throttlePct": 80,
+            "thrustG": 4067,
+            "torqueNm": 0.857,
+            "currentA": 18.63,
+            "rpm": 7565,
+            "powerW": 820.64,
+            "efficiencyGW": 4.96,
+            "temperatureC": 0
+          },
+          {
+            "throttlePct": 90,
+            "thrustG": 4934,
+            "torqueNm": 1.071,
+            "currentA": 26.06,
+            "rpm": 8288,
+            "powerW": 1144.2,
+            "efficiencyGW": 4.31,
+            "temperatureC": 0
+          },
+          {
+            "throttlePct": 100,
+            "thrustG": 5504,
+            "torqueNm": 1.347,
+            "currentA": 36.52,
+            "rpm": 8963,
+            "powerW": 1596.93,
+            "efficiencyGW": 3.45,
+            "temperatureC": 0
+          }
+        ]
+      },
+      {
+        "id": "setup-44.1v-15.0x10.0-2b",
+        "name": "15*10",
+        "voltageV": 44.07727272727273,
+        "propDiameterIn": 15,
+        "propPitchIn": 10,
+        "rpm": 8618,
+        "bladeCount": 2,
+        "currentA": 42.3,
+        "powerW": 1844.49,
+        "staticThrustG": 5609,
+        "performanceCurve": [
+          {
+            "throttlePct": 40,
+            "thrustG": 1104,
+            "torqueNm": 0.249,
+            "currentA": 3.05,
+            "rpm": 3828,
+            "powerW": 135.07,
+            "efficiencyGW": 8.18,
+            "temperatureC": 0
+          },
+          {
+            "throttlePct": 45,
+            "thrustG": 1321,
+            "torqueNm": 0.3,
+            "currentA": 3.86,
+            "rpm": 4205,
+            "powerW": 171.08,
+            "efficiencyGW": 7.72,
+            "temperatureC": 0
+          },
+          {
+            "throttlePct": 50,
+            "thrustG": 1662,
+            "torqueNm": 0.375,
+            "currentA": 5.15,
+            "rpm": 4716,
+            "powerW": 228.12,
+            "efficiencyGW": 7.29,
+            "temperatureC": 0
+          },
+          {
+            "throttlePct": 55,
+            "thrustG": 2168,
+            "torqueNm": 0.492,
+            "currentA": 7.77,
+            "rpm": 5317,
+            "powerW": 343.4,
+            "efficiencyGW": 6.31,
+            "temperatureC": 0
+          },
+          {
+            "throttlePct": 60,
+            "thrustG": 2476,
+            "torqueNm": 0.565,
+            "currentA": 9.61,
+            "rpm": 5713,
+            "powerW": 424.73,
+            "efficiencyGW": 5.83,
+            "temperatureC": 0
+          },
+          {
+            "throttlePct": 65,
+            "thrustG": 2914,
+            "torqueNm": 0.671,
+            "currentA": 11.97,
+            "rpm": 6154,
+            "powerW": 528.31,
+            "efficiencyGW": 5.52,
+            "temperatureC": 0
+          },
+          {
+            "throttlePct": 70,
+            "thrustG": 3355,
+            "torqueNm": 0.775,
+            "currentA": 15.06,
+            "rpm": 6565,
+            "powerW": 663.58,
+            "efficiencyGW": 5.06,
+            "temperatureC": 0
+          },
+          {
+            "throttlePct": 75,
+            "thrustG": 3771,
+            "torqueNm": 0.879,
+            "currentA": 17.8,
+            "rpm": 6953,
+            "powerW": 783.72,
+            "efficiencyGW": 4.81,
+            "temperatureC": 0
+          },
+          {
+            "throttlePct": 80,
+            "thrustG": 4240,
+            "torqueNm": 0.997,
+            "currentA": 21.72,
+            "rpm": 7363,
+            "powerW": 954.68,
+            "efficiencyGW": 4.44,
+            "temperatureC": 0
+          },
+          {
+            "throttlePct": 90,
+            "thrustG": 4731,
+            "torqueNm": 1.276,
+            "currentA": 30.96,
+            "rpm": 8012,
+            "powerW": 1355.9,
+            "efficiencyGW": 3.49,
+            "temperatureC": 0
+          },
+          {
+            "throttlePct": 100,
+            "thrustG": 5609,
+            "torqueNm": 1.545,
+            "currentA": 42.3,
+            "rpm": 8618,
+            "powerW": 1844.49,
+            "efficiencyGW": 3.04,
+            "temperatureC": 0
+          }
+        ]
+      }
+    ]
+  },
+  "kvRating": 0,
+  "kv": 0
+}
